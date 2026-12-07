@@ -5,8 +5,8 @@ A curated directory of creator-economy tools: memberships, digital-product store
 ## 📑 Table of Contents
 
 - [Course Platforms (4)](#course-platforms)
-- [Creator Analytics (3)](#creator-analytics)
-- [Creator Newsletters (5)](#creator-newsletters)
+- [Creator Analytics (4)](#creator-analytics)
+- [Creator Newsletters (6)](#creator-newsletters)
 - [Digital-Product Storefronts (5)](#digital-product-storefronts)
 - [Memberships & Subscriptions (5)](#memberships--subscriptions)
 - [Tips & Donations (2)](#tips--donations)
@@ -22,6 +22,7 @@ A curated directory of creator-economy tools: memberships, digital-product store
 ## Creator Analytics
 
 - [Google Analytics](https://analytics.google.com/) - Free web analytics service by Google for tracking website and app traffic. Provides audience, acquisition, and conversion reports for creators. Integrates with Google Ads and other marketing platforms. ([Read more](/details/google-analytics.md)) `Free` `Web Analytics` `Google` `Conversion Tracking`
+- [IGDataHub](https://igdatahub.com/) - IGDataHub is an Instagram analytics tool for checking any public profile's followers, engagement rate and top posts, comparing creators, and exporting follower lists to CSV. Lookups are free with no account; full data exports are paid. ([Read more](/details/igdatahub.md)) `Freemium` `Instagram` `Social Analytics`
 - [Matomo](https://matomo.org/) - Open-source web analytics platform offering self-hosted and cloud options. Provides traffic insights, goal tracking, and GDPR-compliant data ownership. Free to self-host; paid cloud plans available. ([Read more](/details/matomo.md)) `Open Source` `Self-Hosted` `Web Analytics` `GDPR`
 - [Plausible Analytics](https://plausible.io/) - Lightweight, open-source web analytics tool focused on privacy and simplicity. Offers self-hosting and a paid cloud service. Provides basic traffic metrics without cookies or personal data collection. ([Read more](/details/plausible-analytics.md)) `Open Source` `Self-Hosted` `Privacy` `Web Analytics`
 
@@ -29,6 +30,7 @@ A curated directory of creator-economy tools: memberships, digital-product store
 
 - [Beehiiv](https://www.beehiiv.com/) - Newsletter and growth platform for creators, featuring an editor, referral program, and ad network. Offers free and paid subscription tiers for readers. Monetization tools include native sponsorships and paid newsletters. ([Read more](/details/beehiiv.md)) `Freemium` `Email Newsletters` `Growth Tools` `Ad Network`
 - [ConvertKit](https://convertkit.com/) - Email marketing platform built for creators, offering newsletters, landing pages, and automation. Includes a free plan for up to 10,000 subscribers and paid tiers for advanced sequences. Supports digital product sales and paid newsletters. ([Read more](/details/convertkit.md)) `Freemium` `Email Marketing` `Automation` `Landing Pages`
+- [Elma](https://elma.sh/) - Email platform for sending newsletters, campaigns and automated sequences from one contact list, with transactional email and an API on the same sending domain. 1,000 free credits a month, then $5/mo for 7,500 emails. ([Read more](/details/elma.md)) `Freemium` `API` `Email Newsletters` `Email Marketing` `Mailing Lists` `Automation`
 - [Ghost](https://ghost.org/) - Open-source publishing platform for newsletters and memberships. Creators can run self-hosted instances or use Ghost(Pro) managed hosting. Supports paid subscriptions, email newsletters, and custom themes. ([Read more](/details/ghost.md)) `Open Source` `Self-Hosted` `Paid` `Email Newsletters` `Memberships`
 - [Listmonk](https://listmonk.com/) - Open-source newsletter and mailing list manager with a modern web interface. Self-hosted and supports campaign management, subscriber lists, and templates. Released under the AGPL license. ([Read more](/details/listmonk.md)) `Open Source` `Self-Hosted` `Email Newsletters` `Mailing Lists`
 - [Substack](https://substack.com/) - Newsletter platform that enables writers to publish free or paid email newsletters. Creators own their subscriber list and Substack takes a percentage of paid subscriptions. Simple editor with no setup cost. ([Read more](/details/substack.md)) `Freemium` `Email Newsletters` `Paid Subscriptions` `Writer Tools`
