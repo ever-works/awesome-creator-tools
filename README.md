@@ -8,7 +8,7 @@ A curated directory of creator-economy tools: memberships, digital-product store
 - [Creator Analytics (4)](#creator-analytics)
 - [Creator Newsletters (6)](#creator-newsletters)
 - [Digital-Product Storefronts (5)](#digital-product-storefronts)
-- [Memberships & Subscriptions (5)](#memberships--subscriptions)
+- [Memberships & Subscriptions (6)](#memberships--subscriptions)
 - [Tips & Donations (2)](#tips--donations)
 
 
@@ -49,6 +49,7 @@ A curated directory of creator-economy tools: memberships, digital-product store
 - [Memberful](https://memberful.com/) - Membership software for independent creators and publishers, acquired by Patreon. Handles memberships, gated content, and integrations with newsletters and websites. Operates on a paid subscription plus transaction fee model. ([Read more](/details/memberful.md)) `Paid` `API` `Gated Content` `Newsletter Integrations`
 - [MemberPress](https://memberpress.com/) - WordPress membership plugin for selling subscriptions and restricting content. Self-hosted solution with course, digital download, and affiliate features. Requires a paid annual license. ([Read more](/details/memberpress.md)) `Paid` `Self-Hosted` `WordPress` `Content Restriction`
 - [Patreon](https://www.patreon.com/) - Membership platform for creators to earn recurring income from fans through subscriptions. Creators offer tiered access to exclusive content, community posts, and direct messaging. Charges a percentage of earnings plus payment processing fees. ([Read more](/details/patreon.md)) `Paid` `API` `Creator Economy` `Recurring Billing`
+- [Prosper Social](https://prosper-social.com/) - Social platform for creators based in Paris, combining posts, articles, newsletters and podcasts with paid subscriptions and tips. Creators publish for free, with no ads. Takes an 8% commission on creator revenue plus payment processing fees. ([Read more](/details/prosper-social.md)) `Freemium` `Newsletters` `Podcasts` `Recurring Billing`
 - [Stan](https://stan.store/) - Creator platform for selling digital products, bookings, and memberships through a link-in-bio storefront. Popular with Australian creators and supports integrations with email and social channels. Operates on a monthly subscription model with transaction fees. ([Read more](/details/stan.md)) `Paid` `Digital Downloads` `Bookings` `Link in Bio`
 
 ## Tips & Donations
